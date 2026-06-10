@@ -1,0 +1,2 @@
+1,Monthly Rent,8000.00,expense,rent,1,2026-06
+2,Internet Bill,999.00,expense,utilities,5,2026-06

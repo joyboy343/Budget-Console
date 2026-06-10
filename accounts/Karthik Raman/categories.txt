@@ -1,0 +1,9 @@
+food
+rent
+entertainment
+utilities
+salary
+electronics
+transport
+health
+freelance

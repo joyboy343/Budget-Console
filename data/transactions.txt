@@ -1,0 +1,5 @@
+1,2026-03-01,1500.00,income,salary,Monthly salary
+2,2026-03-05,12.50,expense,food,Lunch at cafe
+3,2026-03-10,85.00,expense,electronics,New headphones
+4,2026-03-12,50.00,expense,utilities,Internet bill
+5,2026-03-15,30.00,expense,entertainment,Movie tickets

@@ -1,0 +1,11 @@
+
+  +----------------------------------------------------------+
+  | Monthly Summary -- 2026-06                               |
+  +----------------------------------------------------------+
+  Total income          Rs.0.00
+  Total expenses        Rs.0.00
+  Net change            +Rs.0.00
+  Current balance       Rs.60450.00
+
+  No expenses for 2026-06.
+

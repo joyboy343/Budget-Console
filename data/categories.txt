@@ -1,0 +1,6 @@
+food
+rent
+entertainment
+utilities
+salary
+electronics

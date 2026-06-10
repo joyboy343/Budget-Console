@@ -1,0 +1,34 @@
+1,2026-03-01,35000.00,income,salary,,March monthly salary
+2,2026-03-01,8000.00,expense,rent,,March rent
+3,2026-03-03,350.00,expense,food,,Breakfast at canteen
+4,2026-03-05,1200.00,expense,food,,Weekly grocery shopping
+5,2026-03-07,450.00,expense,food,lunch,Lunch with friends
+6,2026-03-08,500.00,expense,transport,,Monthly bus pass
+7,2026-03-10,3500.00,expense,electronics,,Sony headphones
+8,2026-03-12,800.00,expense,food,dining,Restaurant dinner
+9,2026-03-14,1500.00,expense,utilities,,Internet and electricity bill
+10,2026-03-15,600.00,expense,food,,Swiggy order
+11,2026-03-18,700.00,expense,transport,,Ola cabs
+12,2026-03-20,800.00,expense,entertainment,,Movie tickets - RRR
+13,2026-03-22,400.00,expense,food,cafe,Cafe Coffee Day
+14,2026-03-25,300.00,expense,food,,Evening snacks
+15,2026-03-28,2000.00,income,freelance,,Website design project
+16,2026-04-01,35000.00,income,salary,,April monthly salary
+17,2026-04-01,8000.00,expense,rent,,April rent
+18,2026-04-03,280.00,expense,food,,Breakfast
+19,2026-04-05,1100.00,expense,food,,Weekly groceries
+20,2026-04-07,400.00,expense,transport,,Metro pass
+21,2026-04-09,1500.00,expense,utilities,,Internet and electricity bill
+22,2026-04-10,350.00,expense,food,lunch,Lunch at office
+23,2026-04-12,1200.00,expense,entertainment,,Concert tickets
+24,2026-04-14,550.00,expense,transport,,Cab rides
+25,2026-04-16,600.00,expense,health,,Doctor consultation
+26,2026-04-18,900.00,expense,food,dining,Restaurant with family
+27,2026-04-20,250.00,expense,food,cafe,Starbucks
+28,2026-04-25,300.00,expense,food,,Grocery top-up
+29,2026-05-01,35000.00,income,salary,,May monthly salary
+30,2026-05-01,8000.00,expense,rent,,May rent
+31,2026-05-03,320.00,expense,food,,Breakfast
+32,2026-05-05,1800.00,expense,food,,Grocery shopping
+33,2026-05-07,400.00,expense,transport,,Bus and metro
+34,2026-05-10,1500.00,expense,utilities,,Monthly bills
